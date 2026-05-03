@@ -1,0 +1,31 @@
+{
+  "todoLists": [
+    {
+      "id": "5459bd8d-af90-4d88-98f3-256fc09d4256",
+      "name": "shopping list",
+      "sys": {
+        "rev": 1
+      }
+    }
+  ],
+  "tasks": [
+    {
+      "id": "ac5a7e39-7379-4e32-9713-51b8497f7983",
+      "todoListId": "5459bd8d-af90-4d88-98f3-256fc09d4256",
+      "text": "Koupit rohlíky",
+      "completed": false,
+      "sys": {
+        "rev": 1
+      }
+    },
+    {
+      "id": "3341b64e-76e3-4b3f-bc39-19705b6f99dd",
+      "todoListId": "5459bd8d-af90-4d88-98f3-256fc09d4256",
+      "text": "pivo",
+      "completed": false,
+      "sys": {
+        "rev": 1
+      }
+    }
+  ]
+}
